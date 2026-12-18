@@ -1,4 +1,16 @@
 {
   "language": "sql",
-  "scripts": []
+  "scripts": [
+    {
+      "id": "sql-20261218-001",
+      "slug": "report-postgresql-tables-without-primary-key",
+      "title": "Report PostgreSQL tables without a primary key",
+      "purpose": "Read PostgreSQL system catalogs and list ordinary or partitioned user tables without a primary key",
+      "script": "scripts/report-postgresql-tables-without-primary-key.sql",
+      "created_at": "2026-12-18",
+      "tags": ["sql", "postgresql", "schema", "primary-key", "audit"],
+      "dedupe_key": "postgresql-missing-primary-key-report",
+      "sha256": "01274a069cbaff21417ff2c92b267ab01cf5f15670f7435ea5635622c9302335"
+    }
+  ]
 }
