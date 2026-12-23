@@ -7,3 +7,9 @@ Practical SQL automation scripts. New files are added only after duplicate, safe
 ```sql
 -- Run scripts/report-postgresql-tables-without-primary-key.sql in PostgreSQL.
 ```
+
+`report-postgresql-long-running-queries.sql` lists active sessions running at least five minutes from `pg_stat_activity` without returning query text. It targets PostgreSQL 12 and later and is read-only.
+
+```sql
+-- Run scripts/report-postgresql-long-running-queries.sql in PostgreSQL.
+```
