@@ -13,3 +13,9 @@ Practical SQL automation scripts. New files are added only after duplicate, safe
 ```sql
 -- Run scripts/report-postgresql-long-running-queries.sql in PostgreSQL.
 ```
+
+`report-postgresql-unused-indexes.sql` lists non-primary, non-unique indexes with zero recorded scans. It targets PostgreSQL 12 and later and is read-only; statistics reset time and workload history must be reviewed before any index change.
+
+```sql
+-- Run scripts/report-postgresql-unused-indexes.sql in PostgreSQL.
+```

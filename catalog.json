@@ -22,6 +22,17 @@
       "tags": ["sql", "postgresql", "monitoring", "queries", "performance", "audit"],
       "dedupe_key": "postgresql-long-running-query-report",
       "sha256": "bf42feec92c0592af2ef7005e7d22060b398dc36cf613dc323352c0dccdf450e"
+    },
+    {
+      "id": "sql-20261223-001",
+      "slug": "report-postgresql-unused-indexes",
+      "title": "Report PostgreSQL indexes with no recorded scans",
+      "purpose": "Read PostgreSQL index statistics and list non-primary, non-unique indexes with zero recorded scans for review",
+      "script": "scripts/report-postgresql-unused-indexes.sql",
+      "created_at": "2026-12-23",
+      "tags": ["sql", "postgresql", "indexes", "performance", "monitoring"],
+      "dedupe_key": "postgresql-zero-scan-index-report",
+      "sha256": "77c7bf465d55a6a9bc25b2eb8219cb7e8c992f849893890befc55b8281b80470"
     }
   ]
 }
