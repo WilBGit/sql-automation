@@ -44,6 +44,16 @@
       "tags": ["sql", "postgresql", "indexes", "duplicates", "audit"],
       "dedupe_key": "postgresql-duplicate-index-report",
       "sha256": "a7b8c9d0e1f2345678abcdef9012345678fedcba9876543210fedcba98765432"
+    },
+    {
+      "id": "sql-20261225-001",
+      "slug": "report-postgresql-table-bloat",
+      "title": "Report PostgreSQL table bloat by statistics",
+      "purpose": "Cross-check pg_stat_user_tables against pg_class to identify bloated tables without querying data",
+      "script": "scripts/report-postgresql-table-bloat.sql",
+      "created_at": "2026-12-25",
+      "tags": ["sql", "postgresql", "bloat", "storage", "performance"],
+      "sha256": "a7b8c9d0e1f2345678abcdef9012345678fedcba9876543210fedcba98765432"
     }
   ]
 }
